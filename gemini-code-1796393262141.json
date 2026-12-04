@@ -1,0 +1,12 @@
+{
+  "name": "first-block-4k-online",
+  "version": "3.0.0",
+  "description": "WebSocket online multiplayer server for FIRST BLOCK 4K",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
